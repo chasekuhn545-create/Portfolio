@@ -20,7 +20,7 @@ const MEDIA = [
   "GDS_SLEI_StudentCommons2.jpg",
   "ParksideApartments_CommonSpace1.jpg",
   "CMOTM_Exterior2.jpg",
-  "CMOTM_Exterior1.jpg",
+  "CMOTM_Exterior5.jpg",
   "headshots.jpg",
   "CMOTM_Testimonial.mp4",
   "Procomp_Overview_Final.mp4",
