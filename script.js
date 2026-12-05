@@ -43,13 +43,14 @@ function isPdf(filename) {
   return /\.pdf$/i.test(filename);
 }
 
-function render() {
+async function render() {
   stage.innerHTML = "";
 
   const filename = MEDIA[index];
   const src = `media/${filename}`;
 
   let el;
+
   if (isVideo(filename)) {
     el = document.createElement("video");
     el.src = src;
@@ -66,11 +67,19 @@ function render() {
     el = document.createElement("img");
     el.src = src;
     el.alt = "";
+
+    // Wait for the browser to decode the image before displaying it.
+    try {
+      await el.decode();
+    } catch (error) {
+      console.error("Could not decode image:", src, error);
+    }
   }
 
   stage.appendChild(el);
   counter.textContent = `${index + 1} / ${MEDIA.length}`;
 }
+
 
 function go(delta) {
   index = (index + delta + MEDIA.length) % MEDIA.length;
