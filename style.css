@@ -1,5 +1,16 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
+#stage img, #stage video {
+  width: 100%;
+  height: auto;
+  /* Prevents the browser from using low-res scaling algorithms */
+  image-rendering: -webkit-optimize-contrast; 
+  image-rendering: crisp-edges;
+  /* Ensures the image fills the space without blurring */
+  object-fit: contain; 
+}
+
+
 html, body {
   height: 100%;
   background: #000;
