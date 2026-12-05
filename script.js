@@ -19,7 +19,6 @@ const MEDIA = [
   "GDS_SLEI_WelcomeCenter5.jpg",
   "GDS_SLEI_StudentCommons2.jpg",
   "ParksideApartments_CommonSpace1.jpg",
-  "ParksideApartments_Exterior.jpg",
   "CMOTM_Exterior2.jpg",
   "CMOTM_Exterior1.jpg",
   "headshots.jpg",
