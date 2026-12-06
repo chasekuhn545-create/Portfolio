@@ -1,7 +1,6 @@
 // List your files here, in the order you want them shown.
 // Just filenames — they should live in the /media folder.
 const MEDIA = [
-  "Chase_Kuhn_Resume.pdf",
   "events.jpg",
   "onsite.jpg",
   "initialfinal1.jpg",
